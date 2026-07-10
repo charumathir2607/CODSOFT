@@ -1,0 +1,42 @@
+Tic-Tac-Toe AI Agent 
+
+##Project Overview
+
+This project is a simple Tic-Tac-Toe game where a human player competes against an AI opponent. The AI uses the Minimax Algorithm, a popular game theory algorithm, to make the best possible move every time. As a result, the AI is unbeatable and will either win or draw if played correctly.
+
+This project helps beginners understand:
+
+Artificial Intelligence basics
+Game Theory
+Search Algorithms
+Minimax Algorithm
+Python Programming
+
+##Features
+
+Human vs AI gameplay
+Unbeatable AI using Minimax Algorithm
+Simple command-line interface
+Input validation
+Detects wins, losses, and draws
+
+##Technologies Used 
+
+Python 3
+How the AI Works 
+
+The AI uses the Minimax Algorithm to evaluate all possible future game states.
+
+Scoring System
+Result	Score
+AI Wins	+1
+Human Wins	-1
+Draw	0
+
+The AI:
+
+Simulates all possible moves.
+Evaluates the outcome of each move.
+Chooses the move with the highest score.
+
+This ensures the AI always makes the optimal move.

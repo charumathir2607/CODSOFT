@@ -1,0 +1,21 @@
+# Movie Recommendation System
+
+A simple movie recommendation system built using Python and content-based filtering.
+
+## Features
+
+- Recommends similar movies based on genres, cast, keywords, and overview
+- Uses CountVectorizer and cosine similarity
+- Command-line interface
+
+## Technologies Used
+
+- Python
+- Pandas
+- Scikit-learn
+- NumPy
+
+## Dataset
+
+TMDB 5000 Movie Datasetnterface
+

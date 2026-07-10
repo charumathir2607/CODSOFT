@@ -1,0 +1,36 @@
+# AI Chatbot
+
+This project was developed as part of the CodSoft AI Internship.
+
+## Project Description
+
+This chatbot interacts with users and responds to predefined inputs using Python.
+
+## Features
+
+* Command Line Interface (CLI) Chatbot
+* Graphical User Interface (GUI) Chatbot
+* Rule-based conversation
+* Easy to use
+
+## Technologies Used
+
+* Python
+* Tkinter
+
+## Files Included
+
+* chatbot_cli.py
+* chatbot_gui.py
+
+## Screenshots
+
+### GUI Chatbot
+![GUI Chatbot](screenshots/gui_chatbot.png)
+
+### CLI Chatbot
+![CLI Chatbot](screenshots/cli_chatbot.png)
+
+## Author
+
+Charumathi R
